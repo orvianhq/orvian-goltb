@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/sigstore/sigstore-go",
+  "commit": "f1f5c2e63eec509dfe6360b822e382352f2eb59b",
+  "sha256": {
+    "go.mod": "c2d92207533fb70c28da0d53b19450912ead932a97a009e3649ac4f1e368ca4c",
+    "go.sum": "d4abcfc5a8dfa1c579817be81535c181885aad5da8464cf0bef00d1e355cb5f2",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+}
