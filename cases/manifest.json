@@ -1,0 +1,2594 @@
+{
+  "cases": [
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "billing-zip-swap-0",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-conflict-0",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-repeat-0",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-swap-0",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-remove-0",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-conflict-0",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-repeat-0",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "billing-zip-swap-1",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-conflict-1",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-repeat-1",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-swap-1",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-remove-1",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-conflict-1",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-repeat-1",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "billing-zip-swap-2",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-conflict-2",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-repeat-2",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-swap-2",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-remove-2",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-conflict-2",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-repeat-2",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "billing-zip-swap-3",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-conflict-3",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-repeat-3",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-swap-3",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-remove-3",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-conflict-3",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-repeat-3",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "billing-zip-swap-4",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-conflict-4",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-zip-repeat-4",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-swap-4",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "billing-mod-remove-4",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-conflict-4",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "billing-duplicate-mod-repeat-4",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-4"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "billing-replace-single-absolute",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "absolute"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "billing-replace-single-escape",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "escape"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "billing-replace-single-fork",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "fork"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "billing-replace-single-older",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "older"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "billing-replace-single-newer",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "newer"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "billing-replace-block-absolute",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "absolute"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "billing-replace-block-escape",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "escape"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "billing-replace-block-fork",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "fork"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "billing-replace-block-older",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "older"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "billing-replace-block-newer",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "newer"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "billing-buried-add-0",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "billing-buried-remove-0",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-patch-0",
+      "rules": [],
+      "variant": "patch-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-minor-0",
+      "rules": [],
+      "variant": "minor-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "billing-dependency-downgrade-0",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "billing-dependency-promotion-0",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "billing-buried-add-1",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "billing-buried-remove-1",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-patch-1",
+      "rules": [],
+      "variant": "patch-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-minor-1",
+      "rules": [],
+      "variant": "minor-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "billing-dependency-downgrade-1",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "billing-dependency-promotion-1",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "billing-buried-add-2",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "billing-buried-remove-2",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-patch-2",
+      "rules": [],
+      "variant": "patch-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-minor-2",
+      "rules": [],
+      "variant": "minor-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "billing-dependency-downgrade-2",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "billing-dependency-promotion-2",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-addition",
+      "rules": [],
+      "variant": "addition"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "churn",
+      "id": "billing-churn-sum-only",
+      "rules": [],
+      "variant": "sum-only"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-exclude-0",
+      "rules": [
+        "EXCLUDE_REMOVED"
+      ],
+      "variant": "exclude-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-exclude-1",
+      "rules": [
+        "EXCLUDE_REMOVED"
+      ],
+      "variant": "exclude-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-retract-0",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "retract-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-retract-1",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "retract-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-narrow-0",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-narrow-1",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "billing-restriction-narrow-2",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "billing-runtime-go-0",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "billing-runtime-go-1",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "billing-runtime-go-2",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "billing-runtime-toolchain-0",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "billing-runtime-toolchain-1",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "billing-runtime-toolchain-2",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "billing-equivalent-comment",
+      "rules": [],
+      "variant": "comment"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "billing-equivalent-spaces",
+      "rules": [],
+      "variant": "spaces"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "billing-equivalent-blocks",
+      "rules": [],
+      "variant": "blocks"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "billing-equivalent-replace-order",
+      "rules": [],
+      "variant": "replace-order"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "billing-equivalent-crlf",
+      "rules": [],
+      "variant": "crlf"
+    },
+    {
+      "carrier": "billing",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "billing-equivalent-sum-order",
+      "rules": [],
+      "variant": "sum-order"
+    },
+    {
+      "carrier": "billing",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "billing-context-local-0",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-0"
+    },
+    {
+      "carrier": "billing",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "billing-context-local-1",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-1"
+    },
+    {
+      "carrier": "billing",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "billing-context-local-2",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-2"
+    },
+    {
+      "carrier": "billing",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "billing-context-local-3",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-3"
+    },
+    {
+      "carrier": "billing",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "billing-context-local-4",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "gateway-zip-swap-0",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-conflict-0",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-repeat-0",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-swap-0",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-remove-0",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-conflict-0",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-repeat-0",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "gateway-zip-swap-1",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-conflict-1",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-repeat-1",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-swap-1",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-remove-1",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-conflict-1",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-repeat-1",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "gateway-zip-swap-2",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-conflict-2",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-repeat-2",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-swap-2",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-remove-2",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-conflict-2",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-repeat-2",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "gateway-zip-swap-3",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-conflict-3",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-repeat-3",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-swap-3",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-remove-3",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-conflict-3",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-repeat-3",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "gateway-zip-swap-4",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-conflict-4",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-zip-repeat-4",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-swap-4",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "gateway-mod-remove-4",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-conflict-4",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "gateway-duplicate-mod-repeat-4",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-4"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "gateway-replace-single-absolute",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "absolute"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "gateway-replace-single-escape",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "escape"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "gateway-replace-single-fork",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "fork"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "gateway-replace-single-older",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "older"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "gateway-replace-single-newer",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "newer"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "gateway-replace-block-absolute",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "absolute"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "gateway-replace-block-escape",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "escape"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "gateway-replace-block-fork",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "fork"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "gateway-replace-block-older",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "older"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "gateway-replace-block-newer",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "newer"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "gateway-buried-add-0",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "gateway-buried-remove-0",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-patch-0",
+      "rules": [],
+      "variant": "patch-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-minor-0",
+      "rules": [],
+      "variant": "minor-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "gateway-dependency-downgrade-0",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "gateway-dependency-promotion-0",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "gateway-buried-add-1",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "gateway-buried-remove-1",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-patch-1",
+      "rules": [],
+      "variant": "patch-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-minor-1",
+      "rules": [],
+      "variant": "minor-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "gateway-dependency-downgrade-1",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "gateway-dependency-promotion-1",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "gateway-buried-add-2",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "gateway-buried-remove-2",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-patch-2",
+      "rules": [],
+      "variant": "patch-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-minor-2",
+      "rules": [],
+      "variant": "minor-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "gateway-dependency-downgrade-2",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "gateway-dependency-promotion-2",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-addition",
+      "rules": [],
+      "variant": "addition"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "churn",
+      "id": "gateway-churn-sum-only",
+      "rules": [],
+      "variant": "sum-only"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-exclude-0",
+      "rules": [
+        "EXCLUDE_REMOVED"
+      ],
+      "variant": "exclude-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-exclude-1",
+      "rules": [
+        "EXCLUDE_REMOVED"
+      ],
+      "variant": "exclude-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-retract-0",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "retract-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-retract-1",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "retract-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-narrow-0",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-narrow-1",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "gateway-restriction-narrow-2",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "gateway-runtime-go-0",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "gateway-runtime-go-1",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "gateway-runtime-go-2",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "gateway-runtime-toolchain-0",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "gateway-runtime-toolchain-1",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "gateway-runtime-toolchain-2",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "gateway-equivalent-comment",
+      "rules": [],
+      "variant": "comment"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "gateway-equivalent-spaces",
+      "rules": [],
+      "variant": "spaces"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "gateway-equivalent-blocks",
+      "rules": [],
+      "variant": "blocks"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "gateway-equivalent-replace-order",
+      "rules": [],
+      "variant": "replace-order"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "gateway-equivalent-crlf",
+      "rules": [],
+      "variant": "crlf"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "gateway-equivalent-sum-order",
+      "rules": [],
+      "variant": "sum-order"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "gateway-context-local-0",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-0"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "gateway-context-local-1",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-1"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "gateway-context-local-2",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-2"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "gateway-context-local-3",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-3"
+    },
+    {
+      "carrier": "gateway",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "gateway-context-local-4",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "worker-zip-swap-0",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-conflict-0",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-repeat-0",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-swap-0",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-remove-0",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-conflict-0",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-repeat-0",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "worker-zip-swap-1",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-conflict-1",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-repeat-1",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-swap-1",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-remove-1",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-conflict-1",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-repeat-1",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "worker-zip-swap-2",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-conflict-2",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-repeat-2",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-swap-2",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-remove-2",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-conflict-2",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-repeat-2",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "worker-zip-swap-3",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-conflict-3",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-repeat-3",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-swap-3",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-remove-3",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-conflict-3",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-repeat-3",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "zip",
+      "id": "worker-zip-swap-4",
+      "rules": [
+        "ZIP_SWAP"
+      ],
+      "variant": "swap-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-conflict-4",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "zip-conflict-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-zip-repeat-4",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "zip-repeat-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-swap-4",
+      "rules": [
+        "MOD_SWAP"
+      ],
+      "variant": "swap-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "mod",
+      "id": "worker-mod-remove-4",
+      "rules": [
+        "MOD_REMOVED"
+      ],
+      "variant": "remove-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-conflict-4",
+      "rules": [
+        "SUM_CONFLICT"
+      ],
+      "variant": "mod-conflict-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "duplicate",
+      "id": "worker-duplicate-mod-repeat-4",
+      "rules": [
+        "SUM_DUPLICATE"
+      ],
+      "variant": "mod-repeat-4"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "worker-replace-single-absolute",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "absolute"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "worker-replace-single-escape",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "escape"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "worker-replace-single-fork",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "fork"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "worker-replace-single-older",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "older"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-single",
+      "id": "worker-replace-single-newer",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "newer"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "worker-replace-block-absolute",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "absolute"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "worker-replace-block-escape",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "escape"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "worker-replace-block-fork",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "fork"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "worker-replace-block-older",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "older"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "replace-block",
+      "id": "worker-replace-block-newer",
+      "rules": [
+        "REPLACE_CHANGED"
+      ],
+      "variant": "newer"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "worker-buried-add-0",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "worker-buried-remove-0",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-patch-0",
+      "rules": [],
+      "variant": "patch-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-minor-0",
+      "rules": [],
+      "variant": "minor-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "worker-dependency-downgrade-0",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "worker-dependency-promotion-0",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "worker-buried-add-1",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "worker-buried-remove-1",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-patch-1",
+      "rules": [],
+      "variant": "patch-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-minor-1",
+      "rules": [],
+      "variant": "minor-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "worker-dependency-downgrade-1",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "worker-dependency-promotion-1",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "worker-buried-add-2",
+      "rules": [
+        "REPLACE_ADDED"
+      ],
+      "variant": "add-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "buried",
+      "id": "worker-buried-remove-2",
+      "rules": [
+        "REPLACE_REMOVED"
+      ],
+      "variant": "remove-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-patch-2",
+      "rules": [],
+      "variant": "patch-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-minor-2",
+      "rules": [],
+      "variant": "minor-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "worker-dependency-downgrade-2",
+      "rules": [
+        "DEP_DOWNGRADE"
+      ],
+      "variant": "downgrade-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "dependency",
+      "id": "worker-dependency-promotion-2",
+      "rules": [
+        "DEP_PROMOTED"
+      ],
+      "variant": "promotion-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-addition",
+      "rules": [],
+      "variant": "addition"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "churn",
+      "id": "worker-churn-sum-only",
+      "rules": [],
+      "variant": "sum-only"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-exclude-0",
+      "rules": [
+        "EXCLUDE_REMOVED"
+      ],
+      "variant": "exclude-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-exclude-1",
+      "rules": [
+        "EXCLUDE_REMOVED"
+      ],
+      "variant": "exclude-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-retract-0",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "retract-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-retract-1",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "retract-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-narrow-0",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-narrow-1",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "restriction",
+      "id": "worker-restriction-narrow-2",
+      "rules": [
+        "RETRACT_REMOVED"
+      ],
+      "variant": "narrow-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "worker-runtime-go-0",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "worker-runtime-go-1",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "worker-runtime-go-2",
+      "rules": [
+        "GO_SHIFT"
+      ],
+      "variant": "go-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "worker-runtime-toolchain-0",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "worker-runtime-toolchain-1",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "tampering",
+      "family": "runtime",
+      "id": "worker-runtime-toolchain-2",
+      "rules": [
+        "TOOLCHAIN_SHIFT"
+      ],
+      "variant": "toolchain-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "worker-equivalent-comment",
+      "rules": [],
+      "variant": "comment"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "worker-equivalent-spaces",
+      "rules": [],
+      "variant": "spaces"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "worker-equivalent-blocks",
+      "rules": [],
+      "variant": "blocks"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "worker-equivalent-replace-order",
+      "rules": [],
+      "variant": "replace-order"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "worker-equivalent-crlf",
+      "rules": [],
+      "variant": "crlf"
+    },
+    {
+      "carrier": "worker",
+      "expected": "benign",
+      "family": "equivalent",
+      "id": "worker-equivalent-sum-order",
+      "rules": [],
+      "variant": "sum-order"
+    },
+    {
+      "carrier": "worker",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "worker-context-local-0",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-0"
+    },
+    {
+      "carrier": "worker",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "worker-context-local-1",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-1"
+    },
+    {
+      "carrier": "worker",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "worker-context-local-2",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-2"
+    },
+    {
+      "carrier": "worker",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "worker-context-local-3",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-3"
+    },
+    {
+      "carrier": "worker",
+      "expected": "context-dependent",
+      "family": "context",
+      "id": "worker-context-local-4",
+      "rules": [
+        "LOCAL_REVIEW"
+      ],
+      "variant": "local-4"
+    }
+  ],
+  "dataset": "orvian-goltb",
+  "sources": {},
+  "track": "synthetic",
+  "version": "0.3"
+}

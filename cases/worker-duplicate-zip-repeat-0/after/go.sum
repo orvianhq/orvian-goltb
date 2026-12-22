@@ -1,0 +1,15 @@
+patches.example.org/protobuf v1.7.6 h1:Jdq1ZfdlW1ORBRd206EjAQekXYATTddhj6frOuZy36Y=
+patches.example.org/protobuf v1.7.6/go.mod h1:bwzCVFpZwknu4cSq2kEXApT9l5VohT9VKm2++vQdSuY=
+worker.example.org/blobs v1.5.4 h1:arcXboIS+V2gaPDGIH1I1jYQ5qmiq9hYKZOrUtT/k/g=
+worker.example.org/blobs v1.5.4/go.mod h1:CzoCgfvIj2/0zma8TyLFCYDFJ2ntdPqfJCi7OnH+RT4=
+worker.example.org/buffer v1.8.7 h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=
+worker.example.org/buffer v1.8.7/go.mod h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=
+worker.example.org/config v0.0.0-20240313120000-abcdef123452 h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=
+worker.example.org/config v0.0.0-20240313120000-abcdef123452/go.mod h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=
+worker.example.org/logger v1.9.8 h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=
+worker.example.org/logger v1.9.8/go.mod h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=
+worker.example.org/scheduler v1.4.3 h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=
+worker.example.org/scheduler v1.4.3/go.mod h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=
+worker.example.org/stream v1.3.2 h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=
+worker.example.org/stream v1.3.2/go.mod h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=
+worker.example.org/stream v1.3.2 h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=

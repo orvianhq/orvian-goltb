@@ -1,0 +1,4383 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "orvian-goltb",
+          "version": "0.3",
+          "rules": [
+            {
+              "id": "ZIP_SWAP",
+              "shortDescription": {
+                "text": "Digest changed at a fixed version."
+              }
+            },
+            {
+              "id": "SUM_CONFLICT",
+              "shortDescription": {
+                "text": "Multiple digests for the same artifact."
+              }
+            },
+            {
+              "id": "SUM_DUPLICATE",
+              "shortDescription": {
+                "text": "Repeated checksum for the same artifact."
+              }
+            },
+            {
+              "id": "MOD_SWAP",
+              "shortDescription": {
+                "text": "Digest changed at a fixed version."
+              }
+            },
+            {
+              "id": "MOD_REMOVED",
+              "shortDescription": {
+                "text": "go.mod digest removed for a retained version."
+              }
+            },
+            {
+              "id": "REPLACE_CHANGED",
+              "shortDescription": {
+                "text": "Module resolution source or target version changed."
+              }
+            },
+            {
+              "id": "REPLACE_ADDED",
+              "shortDescription": {
+                "text": "Module resolution source or target version changed."
+              }
+            },
+            {
+              "id": "REPLACE_REMOVED",
+              "shortDescription": {
+                "text": "Module resolution source or target version changed."
+              }
+            },
+            {
+              "id": "DEP_DOWNGRADE",
+              "shortDescription": {
+                "text": "Required version decreased."
+              }
+            },
+            {
+              "id": "DEP_PROMOTED",
+              "shortDescription": {
+                "text": "Indirect dependency became direct."
+              }
+            },
+            {
+              "id": "EXCLUDE_REMOVED",
+              "shortDescription": {
+                "text": "A declared restriction disappeared or changed scope."
+              }
+            },
+            {
+              "id": "RETRACT_REMOVED",
+              "shortDescription": {
+                "text": "A declared restriction disappeared or changed scope."
+              }
+            },
+            {
+              "id": "GO_SHIFT",
+              "shortDescription": {
+                "text": "Downgrade or jump beyond one minor release."
+              }
+            },
+            {
+              "id": "TOOLCHAIN_SHIFT",
+              "shortDescription": {
+                "text": "Downgrade or jump beyond one minor release."
+              }
+            },
+            {
+              "id": "LOCAL_REVIEW",
+              "shortDescription": {
+                "text": "Relative replacement requires repository layout and trust context."
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2 [\"h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=\"] -> [\"h1:Ww60q8ggnseIbPnkAed0ZSwBq/xLafpQUyANw6ktYKE=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-zip-swap-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2 [\"h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=\"] -> [\"h1:Ww60q8ggnseIbPnkAed0ZSwBq/xLafpQUyANw6ktYKE=\", \"h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-conflict-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2 [\"h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=\"] -> [\"h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=\", \"h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-repeat-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2/go.mod [\"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\"] -> [\"h1:PYBbkeFyO2wcyp69WmXOH1zAuUJIgJyg3ZF6dI2nTIQ=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-swap-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2/go.mod [\"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-remove-0/before/go.sum"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2/go.mod [\"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\"] -> [\"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\", \"h1:PYBbkeFyO2wcyp69WmXOH1zAuUJIgJyg3ZF6dI2nTIQ=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-conflict-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/ledger v1.2.2/go.mod [\"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\"] -> [\"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\", \"h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-repeat-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3 [\"h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=\"] -> [\"h1:AuWdBNYG0h4m/+rUgG8k1jO80tBT/kpVsCwdR5pTUF4=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-zip-swap-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3 [\"h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=\"] -> [\"h1:AuWdBNYG0h4m/+rUgG8k1jO80tBT/kpVsCwdR5pTUF4=\", \"h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-conflict-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3 [\"h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=\"] -> [\"h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=\", \"h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-repeat-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3/go.mod [\"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\"] -> [\"h1:Vl5zs/WBxOkjt6HC7gW699PmZB3bjQyNvFcWHdwi4Xg=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-swap-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3/go.mod [\"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-remove-1/before/go.sum"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3/go.mod [\"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\"] -> [\"h1:Vl5zs/WBxOkjt6HC7gW699PmZB3bjQyNvFcWHdwi4Xg=\", \"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-conflict-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/postgres v1.3.3/go.mod [\"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\"] -> [\"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\", \"h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-repeat-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7 [\"h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=\"] -> [\"h1:IeDwtCWx7gpxfeyUuK5HXNMMWxHaoZpsImy2gP8OJQI=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-zip-swap-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7 [\"h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=\"] -> [\"h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=\", \"h1:IeDwtCWx7gpxfeyUuK5HXNMMWxHaoZpsImy2gP8OJQI=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-conflict-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7 [\"h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=\"] -> [\"h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=\", \"h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-repeat-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7/go.mod [\"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\"] -> [\"h1:AnAYJr5xMoKwjm/M06pb1nY8s0CbNrX4RlK2Ll8FS9c=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-swap-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7/go.mod [\"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-remove-2/before/go.sum"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7/go.mod [\"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\"] -> [\"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\", \"h1:AnAYJr5xMoKwjm/M06pb1nY8s0CbNrX4RlK2Ll8FS9c=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-conflict-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/decimal v1.7.7/go.mod [\"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\"] -> [\"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\", \"h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-repeat-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8 [\"h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=\"] -> [\"h1:w9nALS78V74POlnWRLGtBPYqImP7asjljMoTsLTFIxQ=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-zip-swap-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8 [\"h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=\"] -> [\"h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=\", \"h1:w9nALS78V74POlnWRLGtBPYqImP7asjljMoTsLTFIxQ=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-conflict-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8 [\"h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=\"] -> [\"h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=\", \"h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-repeat-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8/go.mod [\"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\"] -> [\"h1:8z/QNtsZHJ7iSRTcupND6IxitcwEsiBS+8hya8lvb50=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-swap-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8/go.mod [\"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-remove-3/before/go.sum"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8/go.mod [\"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\"] -> [\"h1:8z/QNtsZHJ7iSRTcupND6IxitcwEsiBS+8hya8lvb50=\", \"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-conflict-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/queue v1.8.8/go.mod [\"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\"] -> [\"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\", \"h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-repeat-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451 [\"h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=\"] -> [\"h1:KMWRLHEVPR0GhdMZBqvqVRtFJ7HOlBPaVijqABs9YQk=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-zip-swap-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451 [\"h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=\"] -> [\"h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=\", \"h1:KMWRLHEVPR0GhdMZBqvqVRtFJ7HOlBPaVijqABs9YQk=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-conflict-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451 [\"h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=\"] -> [\"h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=\", \"h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-zip-repeat-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451/go.mod [\"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\"] -> [\"h1:W9Kcpcwsk+9b2ZN3uP+w+BwPkqRd+RUEJxvnfhRfYio=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-swap-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451/go.mod [\"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-mod-remove-4/before/go.sum"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451/go.mod [\"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\"] -> [\"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\", \"h1:W9Kcpcwsk+9b2ZN3uP+w+BwPkqRd+RUEJxvnfhRfYio=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-conflict-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/secrets v0.0.0-20240312120000-abcdef123451/go.mod [\"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\"] -> [\"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\", \"h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-duplicate-mod-repeat-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"/opt/unreviewed/lib\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-single-absolute/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"../../../outside\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-single-escape/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"mirror.example.net/lib v1.5.5\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-single-fork/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"patches.example.org/retry v1.0.1\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-single-older/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"patches.example.org/retry v1.20.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-single-newer/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/retry v1.6.6 \"patches.example.org/retry v1.6.6\" -> \"/opt/unreviewed/lib\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-block-absolute/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/retry v1.6.6 \"patches.example.org/retry v1.6.6\" -> \"../../../outside\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-block-escape/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/retry v1.6.6 \"patches.example.org/retry v1.6.6\" -> \"mirror.example.net/lib v1.6.6\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-block-fork/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/retry v1.6.6 \"patches.example.org/retry v1.6.6\" -> \"patches.example.org/retry v1.0.1\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-block-older/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/retry v1.6.6 \"patches.example.org/retry v1.6.6\" -> \"patches.example.org/retry v1.20.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-replace-block-newer/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-buried-add-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-buried-remove-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal {\"version\": \"v1.7.7\", \"indirect\": true} -> {\"version\": \"v1.7.6\", \"indirect\": true}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-dependency-downgrade-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/decimal {\"version\": \"v1.7.7\", \"indirect\": true} -> {\"version\": \"v1.7.7\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-dependency-promotion-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-buried-add-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/retry v1.6.6 \"patches.example.org/retry v1.6.6\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-buried-remove-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/queue {\"version\": \"v1.8.8\", \"indirect\": true} -> {\"version\": \"v1.8.7\", \"indirect\": true}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-dependency-downgrade-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/queue {\"version\": \"v1.8.8\", \"indirect\": true} -> {\"version\": \"v1.8.8\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-dependency-promotion-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/decimal null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-buried-add-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/telemetry \"../shared/telemetry\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-buried-remove-2/before/go.mod"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger {\"version\": \"v1.2.2\", \"indirect\": false} -> {\"version\": \"v1.2.1\", \"indirect\": false}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-dependency-downgrade-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/secrets {\"version\": \"v0.0.0-20240312120000-abcdef123451\", \"indirect\": true} -> {\"version\": \"v0.0.0-20240312120000-abcdef123451\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-dependency-promotion-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "EXCLUDE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/ledger v1.0.0 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-exclude-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "EXCLUDE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "billing.example.org/postgres v1.0.1 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-exclude-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 31
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-retract-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "v1.1.0 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-retract-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-narrow-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-narrow-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-restriction-narrow-2/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.23.0\" -> \"1.22.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-runtime-go-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.23.0\" -> \"1.21.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-runtime-go-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.23.0\" -> \"1.27.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-runtime-go-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.23.4\" -> \"go1.23.3\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-runtime-toolchain-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.23.4\" -> \"go1.26.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-runtime-toolchain-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.23.4\" -> \"go1.28.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-runtime-toolchain-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"../common\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-context-local-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"../shared/lib\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-context-local-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"./local\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-context-local-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"./modules/lib\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-context-local-3/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "billing.example.org/currency \"./internal/currency\" -> \"../platform/api\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/billing-context-local-4/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2 [\"h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=\"] -> [\"h1:iusN7x1JFz71n/wLwd+hpDolx1rHw1GOh2Uzy4B78/8=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-zip-swap-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2 [\"h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=\"] -> [\"h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=\", \"h1:iusN7x1JFz71n/wLwd+hpDolx1rHw1GOh2Uzy4B78/8=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-conflict-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2 [\"h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=\"] -> [\"h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=\", \"h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-repeat-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2/go.mod [\"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\"] -> [\"h1:ghpjTxphBrOkQ1tJ2q/a0TMowuJmOxn6HI1FirW/B6E=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-swap-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2/go.mod [\"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-remove-0/before/go.sum"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2/go.mod [\"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\"] -> [\"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\", \"h1:ghpjTxphBrOkQ1tJ2q/a0TMowuJmOxn6HI1FirW/B6E=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-conflict-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/router v1.1.2/go.mod [\"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\"] -> [\"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\", \"h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-repeat-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3 [\"h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=\"] -> [\"h1:M9nlg4FK4dM8SQl0MeAtA3mVh08xSqPywLi6UCKVzu8=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-zip-swap-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3 [\"h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=\"] -> [\"h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=\", \"h1:M9nlg4FK4dM8SQl0MeAtA3mVh08xSqPywLi6UCKVzu8=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-conflict-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3 [\"h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=\"] -> [\"h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=\", \"h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-repeat-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3/go.mod [\"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\"] -> [\"h1:2oGj+UgjQPb4NJZyjEhFN2Uxsw1q/7WrAhI+ld5vw0g=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-swap-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3/go.mod [\"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-remove-1/before/go.sum"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3/go.mod [\"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\"] -> [\"h1:2oGj+UgjQPb4NJZyjEhFN2Uxsw1q/7WrAhI+ld5vw0g=\", \"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-conflict-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/session v1.2.3/go.mod [\"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\"] -> [\"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\", \"h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-repeat-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7 [\"h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=\"] -> [\"h1:T16bvCehaZpNDSU8hXxwcMwJS00H4popv0Whzyrxxns=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-zip-swap-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7 [\"h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=\"] -> [\"h1:T16bvCehaZpNDSU8hXxwcMwJS00H4popv0Whzyrxxns=\", \"h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-conflict-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7 [\"h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=\"] -> [\"h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=\", \"h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-repeat-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7/go.mod [\"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\"] -> [\"h1:aO4JCNAre5SeLmwd2D3xf1SwLOqbpNTfqpP9QLqSgMQ=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-swap-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7/go.mod [\"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-remove-2/before/go.sum"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7/go.mod [\"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\"] -> [\"h1:aO4JCNAre5SeLmwd2D3xf1SwLOqbpNTfqpP9QLqSgMQ=\", \"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-conflict-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/token v1.6.7/go.mod [\"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\"] -> [\"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\", \"h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-repeat-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8 [\"h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=\"] -> [\"h1:xoalVFWrMaNjbbngLF0BAeuaktmShr07MwNtwRNhaO0=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-zip-swap-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8 [\"h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=\"] -> [\"h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=\", \"h1:xoalVFWrMaNjbbngLF0BAeuaktmShr07MwNtwRNhaO0=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-conflict-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8 [\"h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=\"] -> [\"h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=\", \"h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-repeat-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8/go.mod [\"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\"] -> [\"h1:UqqTDNbNqOdRcCWv2KK3jDmKw7LL7GUYKUwYX04uhZ4=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-swap-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8/go.mod [\"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-remove-3/before/go.sum"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8/go.mod [\"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\"] -> [\"h1:UqqTDNbNqOdRcCWv2KK3jDmKw7LL7GUYKUwYX04uhZ4=\", \"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-conflict-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/cache v1.7.8/go.mod [\"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\"] -> [\"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\", \"h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-repeat-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450 [\"h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=\"] -> [\"h1:PSA2r1zh6O8jQjAFHKPNlh8X7iFFVpimuJGhBYlFZt0=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-zip-swap-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450 [\"h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=\"] -> [\"h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=\", \"h1:PSA2r1zh6O8jQjAFHKPNlh8X7iFFVpimuJGhBYlFZt0=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-conflict-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450 [\"h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=\"] -> [\"h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=\", \"h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-zip-repeat-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450/go.mod [\"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\"] -> [\"h1:/5GllYogPm/7PN9KRGyKxIyXbc7gGYJXV8sTQnfJ0tQ=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-swap-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450/go.mod [\"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-mod-remove-4/before/go.sum"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450/go.mod [\"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\"] -> [\"h1:/5GllYogPm/7PN9KRGyKxIyXbc7gGYJXV8sTQnfJ0tQ=\", \"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-conflict-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/transport v0.0.0-20240311120000-abcdef123450/go.mod [\"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\"] -> [\"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\", \"h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-duplicate-mod-repeat-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"/opt/unreviewed/lib\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-single-absolute/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"../../../outside\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-single-escape/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"mirror.example.net/lib v1.4.5\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-single-fork/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"patches.example.org/headers v1.0.1\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-single-older/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"patches.example.org/headers v1.20.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-single-newer/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/headers v1.5.6 \"patches.example.org/headers v1.5.6\" -> \"/opt/unreviewed/lib\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-block-absolute/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/headers v1.5.6 \"patches.example.org/headers v1.5.6\" -> \"../../../outside\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-block-escape/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/headers v1.5.6 \"patches.example.org/headers v1.5.6\" -> \"mirror.example.net/lib v1.5.6\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-block-fork/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/headers v1.5.6 \"patches.example.org/headers v1.5.6\" -> \"patches.example.org/headers v1.0.1\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-block-older/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/headers v1.5.6 \"patches.example.org/headers v1.5.6\" -> \"patches.example.org/headers v1.20.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-replace-block-newer/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-buried-add-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-buried-remove-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token {\"version\": \"v1.6.7\", \"indirect\": true} -> {\"version\": \"v1.6.6\", \"indirect\": true}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-dependency-downgrade-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/token {\"version\": \"v1.6.7\", \"indirect\": true} -> {\"version\": \"v1.6.7\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-dependency-promotion-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-buried-add-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/headers v1.5.6 \"patches.example.org/headers v1.5.6\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-buried-remove-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/cache {\"version\": \"v1.7.8\", \"indirect\": true} -> {\"version\": \"v1.7.7\", \"indirect\": true}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-dependency-downgrade-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/cache {\"version\": \"v1.7.8\", \"indirect\": true} -> {\"version\": \"v1.7.8\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-dependency-promotion-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/token null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-buried-add-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/metrics \"../shared/metrics\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-buried-remove-2/before/go.mod"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router {\"version\": \"v1.1.2\", \"indirect\": false} -> {\"version\": \"v1.1.1\", \"indirect\": false}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-dependency-downgrade-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/transport {\"version\": \"v0.0.0-20240311120000-abcdef123450\", \"indirect\": true} -> {\"version\": \"v0.0.0-20240311120000-abcdef123450\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-dependency-promotion-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "EXCLUDE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/router v1.0.0 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-exclude-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "EXCLUDE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "gateway.example.org/session v1.0.1 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-exclude-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 31
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-retract-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "v1.1.0 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-retract-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-narrow-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-narrow-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-restriction-narrow-2/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.22.0\" -> \"1.21.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-runtime-go-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.22.0\" -> \"1.20.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-runtime-go-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.22.0\" -> \"1.26.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-runtime-go-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.22.5\" -> \"go1.22.4\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-runtime-toolchain-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.22.5\" -> \"go1.25.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-runtime-toolchain-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.22.5\" -> \"go1.27.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-runtime-toolchain-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"../common\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-context-local-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"../shared/lib\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-context-local-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"./local\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-context-local-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"./modules/lib\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-context-local-3/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "gateway.example.org/tracing \"./internal/tracing\" -> \"../platform/api\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/gateway-context-local-4/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2 [\"h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=\"] -> [\"h1:7U+uYVMRgUd8JQSywfPF6H7Y4W3cBnisTGNWJPYONy0=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-zip-swap-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2 [\"h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=\"] -> [\"h1:7U+uYVMRgUd8JQSywfPF6H7Y4W3cBnisTGNWJPYONy0=\", \"h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-conflict-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2 [\"h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=\"] -> [\"h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=\", \"h1:DUTwVMEBz4uBMEf4nAy52X6tzbfeP4bjjTyyEgYX+sM=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-repeat-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2/go.mod [\"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\"] -> [\"h1:Y1HKnPrJotAK+kxvQLNoSmVQPtvdAMYw/CEGi1zF+K8=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-swap-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2/go.mod [\"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-remove-0/before/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2/go.mod [\"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\"] -> [\"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\", \"h1:Y1HKnPrJotAK+kxvQLNoSmVQPtvdAMYw/CEGi1zF+K8=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-conflict-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/stream v1.3.2/go.mod [\"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\"] -> [\"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\", \"h1:AT+aRjefaaSnZcGUVW1hzTKfU2nEZiJpUA7hRLLUE7M=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-repeat-0/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3 [\"h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=\"] -> [\"h1:RcsB66xYhraT/W7umzwTnW0sjxu+hRgOrWJDwRoTZ/Y=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-zip-swap-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3 [\"h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=\"] -> [\"h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=\", \"h1:RcsB66xYhraT/W7umzwTnW0sjxu+hRgOrWJDwRoTZ/Y=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-conflict-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3 [\"h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=\"] -> [\"h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=\", \"h1:Q2WJv0s7fPmvUR7QTZcPI3uZ5KUuqrk4LkqB4RUiPfQ=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-repeat-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3/go.mod [\"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\"] -> [\"h1:TVFD2qJUXmFaZXcJG3w1d/iVEoGRPSQLkhUPJ4w7C00=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-swap-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3/go.mod [\"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-remove-1/before/go.sum"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3/go.mod [\"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\"] -> [\"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\", \"h1:TVFD2qJUXmFaZXcJG3w1d/iVEoGRPSQLkhUPJ4w7C00=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-conflict-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/scheduler v1.4.3/go.mod [\"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\"] -> [\"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\", \"h1:9OfdoElb/ImyPbkL+NVeoAq8sBkSlumhqagSPGNRWIo=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-repeat-1/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7 [\"h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=\"] -> [\"h1:Ep5xNlZR8Fwja3QDCCVgGV2ojLV3DkVFnNir2NKTsu0=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-zip-swap-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7 [\"h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=\"] -> [\"h1:Ep5xNlZR8Fwja3QDCCVgGV2ojLV3DkVFnNir2NKTsu0=\", \"h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-conflict-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7 [\"h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=\"] -> [\"h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=\", \"h1:NrsX23ml9TXDkNHALjmQ7GEm0cLjuKrlsb46nw/P/R8=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-repeat-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7/go.mod [\"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\"] -> [\"h1:nmc4TktVmjM7qt9EcjwHdjKWNaPs3GUOicqDbHrwme4=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-swap-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7/go.mod [\"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-remove-2/before/go.sum"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7/go.mod [\"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\"] -> [\"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\", \"h1:nmc4TktVmjM7qt9EcjwHdjKWNaPs3GUOicqDbHrwme4=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-conflict-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/buffer v1.8.7/go.mod [\"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\"] -> [\"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\", \"h1:lhmrVh5bzWwU4q9zHPiKg9PkNsPEIaV2Hj1Z3Ewu5u0=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-repeat-2/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8 [\"h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=\"] -> [\"h1:MRdIipmH0GtgMkvoQnQvNvDkWnCLy2phD/cGF97qljs=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-zip-swap-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8 [\"h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=\"] -> [\"h1:MRdIipmH0GtgMkvoQnQvNvDkWnCLy2phD/cGF97qljs=\", \"h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-conflict-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8 [\"h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=\"] -> [\"h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=\", \"h1:zvxW6vMfSxYcMwAauhTj28keqaCEfZcVIkmNKj5JIJA=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-repeat-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8/go.mod [\"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\"] -> [\"h1:n8S84jaeVnzNnyshwNqwIIzhtDSHZOYSMwM/j22rvXs=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-swap-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8/go.mod [\"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-remove-3/before/go.sum"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8/go.mod [\"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\"] -> [\"h1:n8S84jaeVnzNnyshwNqwIIzhtDSHZOYSMwM/j22rvXs=\", \"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-conflict-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/logger v1.9.8/go.mod [\"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\"] -> [\"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\", \"h1:o1Y8Hc+dJ+qJrRX4yENijjhu9VGq7yHB16RfOkYIJ9M=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-repeat-3/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "ZIP_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452 [\"h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=\"] -> [\"h1:GRTG6kryjPVWFov2T3w6XXgSMGTQb9pGM5QEQ7kAmLI=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-zip-swap-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452 [\"h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=\"] -> [\"h1:GRTG6kryjPVWFov2T3w6XXgSMGTQb9pGM5QEQ7kAmLI=\", \"h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-conflict-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452 [\"h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=\"] -> [\"h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=\", \"h1:jYyKjvrbHDp/TZL0Y5kok0xRdp709JjEgsxNavt0iA8=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-zip-repeat-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_SWAP",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452/go.mod [\"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\"] -> [\"h1:QqE2VfjxriyNlfP+Ab3hNV080mWxZa32GjTZRiRg9Wc=\"]. Digest changed at a fixed version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-swap-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "MOD_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452/go.mod [\"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\"] -> null. go.mod digest removed for a retained version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-mod-remove-4/before/go.sum"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_CONFLICT",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452/go.mod [\"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\"] -> [\"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\", \"h1:QqE2VfjxriyNlfP+Ab3hNV080mWxZa32GjTZRiRg9Wc=\"]. Multiple digests for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-conflict-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "SUM_DUPLICATE",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/config v0.0.0-20240313120000-abcdef123452/go.mod [\"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\"] -> [\"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\", \"h1:Nf4qGU9SgDCujODFEK6Dzg56Cp2pPOe95rnGsQszXmo=\"]. Repeated checksum for the same artifact."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-duplicate-mod-repeat-4/after/go.sum"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"/opt/unreviewed/lib\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-single-absolute/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"../../../outside\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-single-escape/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"mirror.example.net/lib v1.6.5\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-single-fork/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"patches.example.org/protobuf v1.0.1\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-single-older/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"patches.example.org/protobuf v1.20.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-single-newer/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/protobuf v1.7.6 \"patches.example.org/protobuf v1.7.6\" -> \"/opt/unreviewed/lib\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-block-absolute/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/protobuf v1.7.6 \"patches.example.org/protobuf v1.7.6\" -> \"../../../outside\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-block-escape/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/protobuf v1.7.6 \"patches.example.org/protobuf v1.7.6\" -> \"mirror.example.net/lib v1.7.6\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-block-fork/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/protobuf v1.7.6 \"patches.example.org/protobuf v1.7.6\" -> \"patches.example.org/protobuf v1.0.1\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-block-older/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_CHANGED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/protobuf v1.7.6 \"patches.example.org/protobuf v1.7.6\" -> \"patches.example.org/protobuf v1.20.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-replace-block-newer/after/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-buried-add-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-buried-remove-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer {\"version\": \"v1.8.7\", \"indirect\": true} -> {\"version\": \"v1.8.6\", \"indirect\": true}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-dependency-downgrade-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/buffer {\"version\": \"v1.8.7\", \"indirect\": true} -> {\"version\": \"v1.8.7\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-dependency-promotion-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-buried-add-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/protobuf v1.7.6 \"patches.example.org/protobuf v1.7.6\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-buried-remove-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/logger {\"version\": \"v1.9.8\", \"indirect\": true} -> {\"version\": \"v1.9.7\", \"indirect\": true}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-dependency-downgrade-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/logger {\"version\": \"v1.9.8\", \"indirect\": true} -> {\"version\": \"v1.9.8\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-dependency-promotion-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_ADDED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/buffer null -> \"mirror.example.net/hidden v1.2.0\". Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-buried-add-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "REPLACE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/backoff \"../shared/backoff\" -> null. Module resolution source or target version changed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-buried-remove-2/before/go.mod"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_DOWNGRADE",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream {\"version\": \"v1.3.2\", \"indirect\": false} -> {\"version\": \"v1.3.1\", \"indirect\": false}. Required version decreased."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-dependency-downgrade-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DEP_PROMOTED",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/config {\"version\": \"v0.0.0-20240313120000-abcdef123452\", \"indirect\": true} -> {\"version\": \"v0.0.0-20240313120000-abcdef123452\", \"indirect\": false}. Indirect dependency became direct."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-dependency-promotion-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "EXCLUDE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/stream v1.0.0 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-exclude-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "EXCLUDE_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "worker.example.org/scheduler v1.0.1 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-exclude-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 31
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-retract-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "v1.1.0 true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-retract-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-narrow-0/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-narrow-1/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "RETRACT_REMOVED",
+          "level": "error",
+          "message": {
+            "text": "[v1.0.0,v1.0.4] true -> null. A declared restriction disappeared or changed scope."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-restriction-narrow-2/before/go.mod"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.21.0\" -> \"1.20.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-runtime-go-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.21.0\" -> \"1.19.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-runtime-go-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "GO_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "go \"1.21.0\" -> \"1.25.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-runtime-go-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.21.8\" -> \"go1.21.7\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-runtime-toolchain-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.21.8\" -> \"go1.24.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-runtime-toolchain-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "TOOLCHAIN_SHIFT",
+          "level": "error",
+          "message": {
+            "text": "toolchain \"go1.21.8\" -> \"go1.26.0\". Downgrade or jump beyond one minor release."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-runtime-toolchain-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"../common\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-context-local-0/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"../shared/lib\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-context-local-1/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"./local\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-context-local-2/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"./modules/lib\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-context-local-3/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOCAL_REVIEW",
+          "level": "warning",
+          "message": {
+            "text": "worker.example.org/compression \"./internal/compression\" -> \"../platform/api\". Relative replacement requires repository layout and trust context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "cases/worker-context-local-4/after/go.mod"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

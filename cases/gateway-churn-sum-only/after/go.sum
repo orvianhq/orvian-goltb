@@ -1,0 +1,16 @@
+gateway.example.org/cache v1.7.8 h1:UQQo0ILBokNVe50/O+CuI06Tt/dSYV72vuxol31N1h4=
+gateway.example.org/cache v1.7.8/go.mod h1:kVvbwIRd8qQ0AZ03jN4NYGO6RQmjFOp0KfEzd4OziJE=
+gateway.example.org/ratelimit v1.3.4 h1:2Qv4z/ekZ9dDKITTvEImfnh0it97STv8cTgcXKbLw3w=
+gateway.example.org/ratelimit v1.3.4/go.mod h1:FpKWBHBmYZMGxOsqOUX7FJIeMQqBAnBywjDPQQvro0Q=
+gateway.example.org/router v1.1.2 h1:1P3XX731Dy1XkCVYM7c82lEgUoE8JkKQdOLBPChTynA=
+gateway.example.org/router v1.1.2/go.mod h1:AVhrVL2VSAxCU4ev3b2I/7YXoaDSfisqyT8jMwHStyU=
+gateway.example.org/session v1.2.3 h1:I9M0uX3hS+jDSD7gMHc3RkE2sRiy08sxxfaqSRbrQyo=
+gateway.example.org/session v1.2.3/go.mod h1:rJpFepyjSyloNFEUbq+3IcPS5e0Yb5bjqFxt9dgIxHI=
+gateway.example.org/token v1.6.7 h1:vrEqL+sWoOtyfduP0jw2vqdYlRWUXDZuHe4I9gMdotI=
+gateway.example.org/token v1.6.7/go.mod h1:qUW/BdYdHQoCPbD8l6g8IlQgPU+ubldrR4Z3MU5w1h0=
+gateway.example.org/transport v0.0.0-20240311120000-abcdef123450 h1:M6OfzRK4TOVQM8fahxkjXCtt965mzrMP9KdBLdbrhoA=
+gateway.example.org/transport v0.0.0-20240311120000-abcdef123450/go.mod h1:WJn8uYnkz3CF1rOhhE9n2szcRKA+2syjxUMqZqiaB74=
+patches.example.org/headers v1.5.6 h1:OkJs5rktHU42w5QsVyAIgDiMJpfzWfSpq9w2ZX2qSLo=
+patches.example.org/headers v1.5.6/go.mod h1:R/sokDj+GHOiXtMPCVrF4wRK8vFI3zMncDP7/mxlwKQ=
+extra.example.org/observer v1.3.0 h1:hb6bLU1+oLAJqDdj+QCH/YxWK4skd4wxG5d702AXCE0=
+extra.example.org/observer v1.3.0/go.mod h1:Qex6NKCOswmODicw7QL8otHKmwZMbHU7ly/WPtcPZog=

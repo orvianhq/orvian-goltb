@@ -1,0 +1,15 @@
+billing.example.org/decimal v1.7.7 h1:ADtgU0G56gLpivLpqyX/K3pILYch+nEX9/5O688YmEw=
+billing.example.org/decimal v1.7.7/go.mod h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=
+billing.example.org/invoices v1.4.4 h1:5GfQBrZDsY2V042JoXrqlv/cTXBIy2Gyc1v1RLrz2y0=
+billing.example.org/invoices v1.4.4/go.mod h1:FEq+DQrh5P9Ki3cYpNB1VgFz+k1URKbGRZZoIpPiQro=
+billing.example.org/ledger v1.2.2 h1:h3ToXxrWnBPK1oM6mSZ9TmE9YBp6pNpg4kK43M/SLio=
+billing.example.org/ledger v1.2.2/go.mod h1:7l83rClJtsF0TeLb9lsp3FQvpN4cSenjH83DHV3Dxa4=
+billing.example.org/postgres v1.3.3 h1:oIQhl8FI4KDlMf2r4PvpyPgVyiqLL2T039hOxfmYTuA=
+billing.example.org/postgres v1.3.3/go.mod h1:lohWybUR//+e/0xbYgTGAsJgPKyqxyYn3IVBSJzotPI=
+billing.example.org/queue v1.8.8 h1:VjlF7TWflHNPR9f148UgCyF6AL6HZ2TemRxIKlcaYsU=
+billing.example.org/queue v1.8.8/go.mod h1:sxYPRbrmMB3SVKdzkzFLJ+jEbL7wsYTqc+X7y8pBZww=
+billing.example.org/secrets v0.0.0-20240312120000-abcdef123451 h1:+sd8Y7NzJMdi5p3qJdDtELyZ8116cWSYLKYykAy3HyM=
+billing.example.org/secrets v0.0.0-20240312120000-abcdef123451/go.mod h1:7xbjCTS+sNxTnWMSk68Ope7wzyt6CY31mQRxccMhSnI=
+patches.example.org/retry v1.6.6 h1:ZVB6dtHdixDdnV2LPoCSJLfiV8iKk9Imt+bA1O3fX/8=
+patches.example.org/retry v1.6.6/go.mod h1:I6MI8H76zfjlYvfLZHzIgpn01SOvgGm9jGo0LirIXbk=
+billing.example.org/decimal v1.7.7/go.mod h1:1KJWKM1NOoSS+Bh/3BPBlI/gbzZXRzlYEqpu9vAPTyY=
