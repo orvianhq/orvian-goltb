@@ -1,0 +1,29 @@
+{
+  "title": "orvian-goltb v1.0.0 — Go module tampering benchmark and verification harness",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "creators": [
+    {
+      "name": "Orvian Research"
+    }
+  ],
+  "description": "<p>Offline Python tooling for comparing Go module metadata changes in go.mod and go.sum. The synthetic corpus contains 267 cases across 12 families, three synthetic baseline models and an author-supplied verifier with JSON and SARIF 2.1.0 output. The separate pinned sigstore-go carrier supports three injected edits. Scores describe self-evaluation on synthetic cases.</p>",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "notes": "Proposed licensing for deposit review: Apache-2.0 for software and CC-BY-4.0 for original synthetic data. Confirm these terms with the rights holder before publication. Third-party carrier files retain their upstream license and attribution requirements.",
+  "keywords": [
+    "Go lockfiles",
+    "go.mod",
+    "go.sum",
+    "software supply-chain benchmarks",
+    "dependency integrity",
+    "SARIF 2.1.0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25219441",
+      "scheme": "doi",
+      "relation": "references"
+    }
+  ]
+}
